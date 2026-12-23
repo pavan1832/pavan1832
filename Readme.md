@@ -14,7 +14,7 @@
 
 ## 🔭 Quick info
 - **Name:** Lokpavan P  
-- **Experience:** Software developer with hands-on experience building real-world applications 
+- **Experience:** Software Engineer Intern at Synopsys with hands on experience on Python, Perl and Tcl 
 - **Primary Focus:** End-to-end application development with a strong focus on fundamentals
 - **Portfolio:** https://lokpavan-portfolio.vercel.app/ 
 - **Email:** lokpavan54@gmail.com
